@@ -104,8 +104,28 @@ button:hover{
 a{
 text-decoration: none;
 }
+.scroll-bar{
+width:300px;
+overflow: hidden;
+white-space: nowrap;
 
+}
 
+.scroll-bar h5{
+color: red;
+display: inline-block;
+animation:scrollText 5s linear infinite;
+
+}
+@keyframes scrollText {
+0%{
+  transform:translateX(100%);
+}
+100%{
+ transform:translateX(-100%);
+}
+
+}
 </style>
 </head>
 <body>
@@ -259,19 +279,32 @@ String role= request.getParameter("role");
         		
         		response.sendRedirect("trainerhome.jsp");
         	}else{
-        		
-        		out.println("<h5>Wrong Role</h5>");
+        		%>
+                <div class="scroll-bar">
+                  <h5>Wrong role, choose correct role</h5>
+                </div>
+               
+               <%
         		
         	}	
 
         } else {
-
-        	out.println("<h5>Wrong Password</h5>");
+        	%>
+            <div class="scroll-bar">
+              <h5>please enter valid password</h5>
+            </div>
+           
+           <%
+        
         }
 
     } else {
-
-        out.println("<h5>Wrong Email</h5>");
+         %>
+         <div class="scroll-bar">
+           <h5>please enter a valid email</h5>
+         </div>
+        
+        <%
     }
 
     rs.close();

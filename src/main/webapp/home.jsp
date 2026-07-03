@@ -11,33 +11,55 @@ margin:0;
 box-sizing: border-box;
 }
 nav{
-height:60px;
-background-color:white;
-width: 100vw;
-box-shadow: 2px 1px 6px 1px menutext;
-display: flex;
-align-items: center;
-
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background: #1f2937;
+    padding: 15px;
+    
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
 }
 
-
-button{
-height: 62px;
-width:110px;
-background-color: white;
-border: none;
-color: black;
-border-bottom: 2px solid transparent;
-
-font: bold;
-font-size: 15px;
+nav a{
+    text-decoration: none;
 }
 
+nav button{
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
 
+nav button:hover{
+    background: #00bcd4;
+    color: black;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
 
-button:hover{
-border-bottom:2px solid blue;
-cursor: pointer;
+#Logout{
+    background: crimson;
+    color: white;
+    border: none;
+}
+
+#Logout:hover{
+    background: darkred;
+}
+
+#home{
+    background: #28a745;
+    border: none;
+}
+
+#home:hover{
+    background: #1f8a38;
 }
 
 div{
